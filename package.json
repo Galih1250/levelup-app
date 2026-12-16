@@ -1,0 +1,12 @@
+{
+  "name": "levelup-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@levelup/ui run dev",
+    "build:ui": "npm --workspace=@levelup/ui run build"
+  }
+}
