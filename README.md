@@ -9,25 +9,11 @@ Aplikasi produktivitas *local-first* berbasis desktop (React, Vite, dan Tauri v2
 - **Hard-Stop, Task-Gating & Lock Overlay**: Memicu *overlay* dan mengarahkan jendela aplikasi ke *foreground* (`show`, `unminimize`, `setAlwaysOnTop`, `setFocus`) melalui `tauriOsBridge` ketika kondisi pemicu terpenuhi atau sesi berakhir.
 - **Integrasi System Tray & Penyimpanan Lokal**: Mendukung operasional *background*/*tray* dan penyimpanan data lokal tanpa bergantung pada *cloud* eksternal.
 
-## Struktur Monorepo
-
-`levelup-app/
-├── apps/
-│   └── desktop/               # Aplikasi desktop Tauri v2 (@levelup/desktop)
-│       └── src-tauri/
-│           ├── capabilities/  # Izin Tauri v2 (termasuk core:window:allow-*)
-│           └── tauri.conf.json
-├── packages/
-│   └── ui/                    # Frontend React + Vite (@levelup/ui)
-│       └── dist/              # Hasil build aset web (diacu oleh frontendDist)
-└── .gitignore`
-
-Prasyarat
+## Prasyarat
 Node.js & npm
-
 Rust (rustc dan cargo) beserta dependensi Tauri v2 untuk platform target (Windows/Linux/macOS)
 
-Menjalankan Aplikasi
+## Menjalankan Aplikasi
 1. Mode Development
 Jalankan dari folder apps/desktop (atau sesuaikan dengan script di package.json):
 
